@@ -1,2 +1,7 @@
-# wishbloom-anime-starlight-dream
-WishBloom Anime Starlight Dream birthday template demo
+# WishBloom — Anime Starlight Dream
+
+Birthday website template demo by WishBloom. Every Birthday Deserves a Beautiful Surprise.
+
+Live demo: https://seezuofficial.github.io/wishbloom-anime-starlight-dream/
+
+Order: DM WISHBLOOM on Instagram @wishbloomfor.you
